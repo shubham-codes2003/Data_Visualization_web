@@ -2,6 +2,12 @@
 
 A full-stack MERN web app for uploading CSV and Excel files, editing tables, and viewing interactive charts on a dashboard.
 
+## Live Demo
+
+Live Demo: https://data-visualization-web-seven.vercel.app
+> Note: The backend runs on Render's free tier, so the first request may take 30–50 seconds to wake up.
+
+
 ## Features
 
 - Upload and parse CSV and Excel files
